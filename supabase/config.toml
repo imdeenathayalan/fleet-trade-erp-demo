@@ -1,0 +1,10 @@
+# Supabase CLI Project Configuration
+project_id = "inaivo-fleet-trade-erp"
+
+[api]
+enabled = true
+schemas = ["public"]
+max_rows = 1000
+
+[db]
+major_version = 15

@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #03132f;
+  --color-blue-700: #104477;
+  --color-teal-700: #0b6e7d;
+  --color-teal-500: #078e9f;
+  --color-teal-300: #00b9b1;
+  --color-canvas: #f5f7f9;
+  --color-surface: #ffffff;
+  --color-border: #dde3ea;
+  --color-ink: #0f172a;
+  --color-muted: #5b6778;
+  --color-success-bg: #e8f2ee;
+  --color-success-text: #1b5e4a;
+  --color-success-border: #c5ded4;
+  --color-warning-bg: #f6f1e2;
+  --color-warning-text: #6e5418;
+  --color-warning-border: #e5d8b2;
+  --color-danger-bg: #f7eae8;
+  --color-danger-text: #8a2c23;
+  --color-danger-border: #e6c6c2;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-canvas: #f5f7f9;
+  --bg-surface: #ffffff;
+  --bg-subtle: #edf1f5;
+  --text-primary: #0f172a;
+  --text-secondary: #5b6778;
+  --text-muted: #7e8a9a;
+  --border-default: #dde3ea;
+  --border-strong: #c4cdd8;
+  --accent-primary: #104477;
+  --accent-primary-hover: #0b3258;
+  --accent-primary-subtle: #ebf2f7;
+  --accent-teal: #0b6e7d;
+  --status-success-bg: #e8f2ee;
+  --status-success-fg: #1b5e4a;
+  --status-warning-bg: #f6f1e2;
+  --status-warning-fg: #6e5418;
+  --status-danger-bg: #f7eae8;
+  --status-danger-fg: #8a2c23;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    border-color: var(--border-default);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+input[type="date"],
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
